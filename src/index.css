@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --bg-cream: #FFF8ED;
+    --bg-beige: #F1E3D3;
+    --bg-ivory: #FAF6EF;
+    --color-coffee: #5C4033;
+    --color-mocha: #967259;
+    --color-caramel: #C8A27A;
+    --border-soft: #E5D5C3;
+    --text-primary: #3E2C23;
+    --text-secondary: #806B5B;
+  }
+
+  html {
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    background-color: #FFF8ED;
+    color: #3E2C23;
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: 'Fraunces', Georgia, serif;
+    text-wrap: balance;
+  }
+
+  .font-mono-tabular {
+    font-family: 'IBM Plex Mono', ui-monospace, SFMono-Regular, monospace;
+    font-variant-numeric: tabular-nums;
+  }
+
+  .tabular-nums {
+    font-variant-numeric: tabular-nums;
+  }
+}
+
+.library-backdrop {
+  background-color: #FFF8ED;
+  background-image: url('/src/assets/images/library_hero_backdrop_1796640260350.jpg');
+  background-size: cover;
+  background-position: center;
+}
+
+@media (min-width: 1024px) {
+  .library-backdrop-fixed {
+    background-attachment: fixed;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

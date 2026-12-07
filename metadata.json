@@ -1,0 +1,6 @@
+{
+  "name": "Smart Library Book Recommender",
+  "description": "An intelligent college library management and AI-powered book discovery platform built with React, Supabase, and Google Gemini.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
